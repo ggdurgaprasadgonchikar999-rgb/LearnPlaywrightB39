@@ -16,9 +16,7 @@ await page.getByRole('button', { name: 'Submit' }).click();
 await expect(page.getByText(`Name:${data['Full name']}`, { exact: true })).toBeVisible();
 await expect(page.getByText(`Email:${data.Email}`, { exact: true })).toBeVisible();
 await expect(page.getByText(`Current Address :${data['Current Address']}`, { exact: true })).toBeVisible();
-await expect(page.getByText(`Permananet Address :${data['Permanent Address']}`, { exact: true })).toBeVisible();
-
-
+await expect(page.getByText(`Permanent Address :${data['Permanent Address']}`, { exact: true })).toBeVisible();
 
 
 });
